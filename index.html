@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجات كروشيه - Asmaa Zahy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="yarn"></div>
+        <p>جار التحميل...</p>
+    </div>
+
+    <!-- Website Content -->
+    <div id="content" style="display: none;">
+        <header>
+            <h1>منتجات كروشيه يدوية</h1>
+            <p>من تصميم <span>Asmaa Zahy</span></p>
+        </header>
+
+        <section class="products">
+            <div class="product-card">
+                <img src="/2/1.jpeg" alt="كروشيه 1">
+                <h3>حقيبة كروشيه</h3>
+                <p>حقيبة يدوية أنيقة مصنوعة بخيوط عالية الجودة.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="/2/3.jpeg" alt="كروشيه 2">
+                <h3>مفرش طاولة</h3>
+                <p>مفرش أنيق يضيف لمسة دافئة لمنزلك.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="/2/2.jpeg" alt="كروشيه 3">
+                <h3>قبعة شتوية</h3>
+                <p>قبعة أنيقة تدفئك في أيام الشتاء الباردة.</p>
+            </div>
+        </section>
+
+        <footer id="contact">
+            <h2>تواصل معنا</h2>
+            <ul>
+                <li>📞 الهاتف: <a href="tel:+201063807274">+20 1063807274</a></li>
+                <li>📧 البريد الإلكتروني: <a href="mailto:asmaasoliman74@gmail.com">asmaasoliman74@gmail.com</a></li>
+            </ul>
+        </footer>
+    </div>
+
+    <script>
+        // Loading Animation
+        window.onload = function() {
+            setTimeout(() => {
+                document.getElementById('loader').style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+            }, 2000);
+        };
+
+        // Scroll Animation for Contact
+        window.addEventListener('scroll', function() {
+            const contact = document.getElementById('contact');
+            const contactPos = contact.getBoundingClientRect().top;
+            const screenPos = window.innerHeight / 1.3;
+            if (contactPos < screenPos) {
+                contact.classList.add('show');
+            }
+        });
+    </script>
+</body>
+</html>
